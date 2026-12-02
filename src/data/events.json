@@ -1,20 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T05:41:26.370Z",
+  "fetchedAt": "2026-12-02T12:57:33.123Z",
   "events": [
-    {
-      "uid": "event_317393658@meetup.com",
-      "feed": "meetup:yorkdevelopers",
-      "group": "coffee",
-      "title": "Weekly Tech Social - Code and Coffee (Wednesday)",
-      "start": "2026-12-02T08:00:00.000Z",
-      "end": "2026-12-02T10:00:00.000Z",
-      "url": "https://www.meetup.com/yorkdevelopers/events/317393658/",
-      "venue": "200 Degrees Coffee Shop",
-      "address": "68 Low Petergate, York",
-      "summary": "Join a sociable group of Tech professionals in our get together. We are a group of Tech Professionals who meet before our working day to discuss the latest in Software Development practices, Data, Agile, the latest Tech news and more! Are you looking for your first step in the York Tech Community or if you are looking ...",
-      "series": true,
-      "seen": "2026-11-12T12:18:11.024Z"
-    },
     {
       "uid": "event_317220977@meetup.com",
       "feed": "meetup:accu-york",
@@ -68,6 +54,19 @@
       "summary": "Join a sociable group of Tech professionals in our get together. We are a group of Tech Professionals who meet before our working day to discuss the latest in Software Development practices, Data, Agile, the latest Tech news and more! Are you looking for your first step in the York Tech Community or if you are looking ...",
       "series": true,
       "seen": "2026-11-19T12:36:18.228Z"
+    },
+    {
+      "uid": "event_317656091@meetup.com",
+      "feed": "meetup:slurp-and-learn-community-ai-education",
+      "group": "slurp",
+      "title": "slurp 'n Learn: the slurp Christmas Hackathon",
+      "start": "2026-12-09T18:00:00.000Z",
+      "end": "2026-12-09T21:00:00.000Z",
+      "url": "https://www.meetup.com/slurp-and-learn-community-ai-education/events/317656091/",
+      "venue": "Patch",
+      "address": "The Bonding Warehouse, Terry Ave, York YO1 6FA, York",
+      "summary": "THIS MONTH: Wednesday 9 December, the slurp Christmas Hackathon For the last slurp 'n Learn of the year we're doing something a little different, and in keeping with the spirit of Christmas. In the spirit of giving, we'll spend the evening building something useful for York, and we'll host the winning builds free for ...",
+      "seen": "2026-12-02T12:57:33.123Z"
     },
     {
       "uid": "eventbrite-1999359127973",
@@ -288,6 +287,19 @@
       "summary": "Join a sociable group of Tech professionals in our get together. We are a group of Tech Professionals who meet before our working day to discuss the latest in Software Development practices, Data, Agile, the latest Tech news and more! Are you looking for your first step in the York Tech Community or if you are looking ...",
       "series": true,
       "seen": "2026-11-25T13:58:28.992Z"
+    },
+    {
+      "uid": "event_nklzjtykccbbc@meetup.com",
+      "feed": "meetup:yorkdevelopers",
+      "group": "games",
+      "title": "Game Developers, Monthly Meeting",
+      "start": "2027-01-20T19:00:00.000Z",
+      "end": "2027-01-20T21:00:00.000Z",
+      "url": "https://www.meetup.com/yorkdevelopers/events/nklzjtykccbbc/",
+      "venue": "House Of Trembling Madness // Lendal (No table bookings)",
+      "address": "14 Lendal, York",
+      "summary": "Our regular meetup at the House of Trembling Madness (Lendal). Third Wednesday of the month. We have the right hand meeting room booked, right at the top of the pub, ask the staff if you have any trouble finding.",
+      "seen": "2026-12-02T12:57:33.123Z"
     },
     {
       "uid": "manual-coffee-2027-01-25-08-00",
