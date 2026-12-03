@@ -1,19 +1,6 @@
 {
-  "fetchedAt": "2026-12-02T12:57:33.123Z",
+  "fetchedAt": "2026-12-03T17:05:00.503Z",
   "events": [
-    {
-      "uid": "event_317220977@meetup.com",
-      "feed": "meetup:accu-york",
-      "group": "accu",
-      "title": "What does it mean to be a programmer?",
-      "start": "2026-12-02T18:00:00.000Z",
-      "end": "2026-12-02T21:00:00.000Z",
-      "url": "https://www.meetup.com/accu-york/events/317220977/",
-      "venue": "Patch",
-      "address": "The Bonding Warehouse, Terry Ave, York YO1 6FA, York",
-      "summary": "🕡 Doors open 18:30 📋 Intro and admin 18:50 🗣️ A open session lead by Gareth Lloyd. What is hype what is real? Has everything changed, or are some things timeless? Everybody has their own experiences as a programmer and also with/without AI. In this session we will try to ask questions to ourselves, and try to work ...",
-      "seen": "2026-11-01T00:00:00.000Z"
-    },
     {
       "uid": "event_317548940@meetup.com",
       "feed": "meetup:york-geeks-lunch-club",
@@ -150,18 +137,18 @@
       "seen": "2026-11-11T12:50:41.346Z"
     },
     {
-      "uid": "event_lhpzbvyjcqbfc@meetup.com",
+      "uid": "event_317684511@meetup.com",
       "feed": "meetup:yorkdevelopers",
       "group": "coffee",
       "title": "Weekly Tech Social - Code and Coffee (Wednesday)",
       "start": "2026-12-23T08:00:00.000Z",
       "end": "2026-12-23T10:00:00.000Z",
-      "url": "https://www.meetup.com/yorkdevelopers/events/lhpzbvyjcqbfc/",
+      "url": "https://www.meetup.com/yorkdevelopers/events/317684511/",
       "venue": "200 Degrees Coffee Shop",
       "address": "68 Low Petergate, York",
       "summary": "Join a sociable group of Tech professionals in our get together. We are a group of Tech Professionals who meet before our working day to discuss the latest in Software Development practices, Data, Agile, the latest Tech news and more! Are you looking for your first step in the York Tech Community or if you are looking ...",
       "series": true,
-      "seen": "2026-11-01T00:00:00.000Z"
+      "seen": "2026-12-03T17:05:00.503Z"
     },
     {
       "uid": "manual-coffee-2026-12-28-08-00",
