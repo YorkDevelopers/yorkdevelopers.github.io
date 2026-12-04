@@ -47,6 +47,21 @@
     },
     {
       "status": "pending",
+      "found": "2026-12-04T22:22:57.977Z",
+      "id": "luma-evt-ueaj2chxsacadeu",
+      "source": "Luma",
+      "title": "Gingerbread Decorating",
+      "start": "2026-12-06T17:00:00.000Z",
+      "end": "2026-12-06T18:00:00.000Z",
+      "url": "https://lu.ma/gb7dkv7g",
+      "host": "Student Castle York: Events Calendar",
+      "venue": "Student Castle York",
+      "address": "Student Castle York, 80 Walmgate, York YO1 9TL, UK",
+      "summary": "",
+      "announced": true
+    },
+    {
+      "status": "pending",
       "found": "2026-11-13T21:14:37.320Z",
       "id": "eventbrite-1992810323322",
       "source": "Eventbrite",
