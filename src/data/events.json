@@ -1,20 +1,6 @@
 {
-  "fetchedAt": "2026-12-06T22:17:05.159Z",
+  "fetchedAt": "2026-12-07T14:48:38.978Z",
   "events": [
-    {
-      "uid": "manual-coffee-2026-12-07-08-00",
-      "feed": "manual",
-      "group": "coffee",
-      "title": "Weekly Tech Social - Code and Coffee (Monday)",
-      "start": "2026-12-07T08:00:00.000Z",
-      "end": "2026-12-07T10:00:00.000Z",
-      "url": "https://www.meetup.com/yorkdevelopers/",
-      "venue": "Caffè Nero, Spurriergate",
-      "address": "York",
-      "summary": "The Monday morning Code and Coffee. A sociable group of tech people meeting before the working day to talk software, data, agile and the latest tech news. Just turn up.",
-      "series": true,
-      "seen": "2026-11-11T12:50:41.346Z"
-    },
     {
       "uid": "event_317495071@meetup.com",
       "feed": "meetup:yorkdevelopers",
