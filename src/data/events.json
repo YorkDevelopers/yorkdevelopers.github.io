@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T19:33:50.574Z",
+  "fetchedAt": "2026-12-18T10:23:22.854Z",
   "events": [
     {
       "uid": "manual-coffee-2026-12-21-08-00",
@@ -125,6 +125,19 @@
       "address": "1 Coney Street, York, YO1 9QL",
       "summary": "A fireside, one-to-one conversation with Hawa Kandeh, founder of AiTechTouch, followed by speed networking!",
       "seen": "2026-11-16T12:30:11.318Z"
+    },
+    {
+      "uid": "eventbrite-2007201213863",
+      "feed": "eventbrite:https://www.eventbrite.com/o/york-game-makers-guild-120980771551",
+      "group": "guild",
+      "title": "York Game Makers Guild - January 2027 Gathering",
+      "start": "2027-01-14T19:00:00.000Z",
+      "end": "2027-01-14T21:00:00.000Z",
+      "url": "https://www.eventbrite.com/e/york-game-makers-guild-january-2027-gathering-tickets-2007201213863",
+      "venue": "Patch York",
+      "address": "Terry Avenue, York, YO1 6FA",
+      "summary": "York Game Maker's Guild's 1st gathering of the 2027! Let's kick this off right! Come see everyone & show us what you're working on!",
+      "seen": "2026-12-18T10:23:22.854Z"
     },
     {
       "uid": "manual-coffee-2027-01-18-08-00",
