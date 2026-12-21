@@ -298,6 +298,20 @@
       "address": "14 Lendal, York",
       "summary": "Our regular meetup at the House of Trembling Madness (Lendal). Third Wednesday of the month. We have the right hand meeting room booked, right at the top of the pub, ask the staff if you have any trouble finding.",
       "seen": "2026-11-01T00:00:00.000Z"
+    },
+    {
+      "uid": "manual-coffee-2026-12-21-08-00",
+      "feed": "manual",
+      "group": "coffee",
+      "title": "Weekly Tech Social - Code and Coffee (Monday)",
+      "start": "2026-12-21T08:00:00.000Z",
+      "end": "2026-12-21T10:00:00.000Z",
+      "url": "https://www.meetup.com/yorkdevelopers/",
+      "venue": "Caffè Nero, Spurriergate",
+      "address": "York",
+      "summary": "The Monday morning Code and Coffee. A sociable group of tech people meeting before the working day to talk software, data, agile and the latest tech news. Just turn up.",
+      "series": true,
+      "seen": "2026-11-11T12:50:41.346Z"
     }
   ]
 }
