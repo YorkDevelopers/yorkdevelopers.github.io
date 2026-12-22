@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T22:25:20.047Z",
+  "fetchedAt": "2026-12-22T11:05:24.043Z",
   "events": [
     {
       "uid": "event_317684511@meetup.com",
@@ -249,6 +249,20 @@
       "summary": "Join a sociable group of Tech professionals in our get together. We are a group of Tech Professionals who meet before our working day to discuss the latest in Software Development practices, Data, Agile, the latest Tech news and more! Are you looking for your first step in the York Tech Community or if you are looking ...",
       "series": true,
       "seen": "2026-12-16T15:08:52.263Z"
+    },
+    {
+      "uid": "manual-coffee-2027-02-15-08-00",
+      "feed": "manual",
+      "group": "coffee",
+      "title": "Weekly Tech Social - Code and Coffee (Monday)",
+      "start": "2027-02-15T08:00:00.000Z",
+      "end": "2027-02-15T10:00:00.000Z",
+      "url": "https://www.meetup.com/yorkdevelopers/",
+      "venue": "Caffè Nero, Spurriergate",
+      "address": "York",
+      "summary": "The Monday morning Code and Coffee. A sociable group of tech people meeting before the working day to talk software, data, agile and the latest tech news. Just turn up.",
+      "series": true,
+      "seen": "2026-12-22T11:05:24.043Z"
     },
     {
       "uid": "event_lhpzbvykcdbwb@meetup.com",
